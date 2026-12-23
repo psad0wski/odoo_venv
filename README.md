@@ -5,7 +5,7 @@
 This sets up a local Python venv so VS Code understands Odoo: autocompletion, go-to-definition, and *should* remove "import could not be resolved" problems. It's editor-only --> doesn't run Odoo.
 
 **setup:** open your preferred slop spewing machine in the repo and say:
->"Follow the instructions in `odoo-venv-setup.md` to set up my venv."
+>"Follow the instructions in `README.md` to set up my venv."
 
 Afterwards, in VS Code: `Cmd+Shift+P` --> Python: Select Interpreter --> `./.venv/bin/python` --> Developer: Reload Window (restart should work too)
 
